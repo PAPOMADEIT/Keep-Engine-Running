@@ -1,0 +1,41 @@
+Keep Engine Running
+
+Version: 1.0.0
+
+This mod is designed to work on a NON-OFFICIAL port of GTA VI on PC. It may be unstable or not work properly on other runners or game builds.
+
+This mod contains:
+- No files belonging to Rockstar Games
+- No port or files required for a port
+- No bypassing of anti-piracy protections
+
+Prerequisite: VISE
+
+Description
+
+Keep Engine Running makes the game's existing engine-on-vehicle-exit behavior the default. Leave the driver's seat with one normal exit press and a vehicle that was already running will continue idling.
+
+- Works with Xbox Y, PlayStation Triangle, and the keyboard vehicle-exit key.
+- Does not start an engine that was already off.
+- Does not override damage, fuel depletion, or scripted shutdowns.
+- Tested only with VODKA.
+- ViceHook is not required.
+
+Installation
+
+1. Install VISE with Luau script support and start VODKA once to check that it works.
+2. Close the game.
+3. Copy scripts/keep_engine_running.luau into the VODKA scripts folder.
+4. Start the game, drive a vehicle, stop, and exit normally.
+
+The engine should continue idling.
+
+Removal
+
+Close the game and delete scripts/keep_engine_running.luau from the VODKA folder, then restart the game.
+
+Not working?
+
+Confirm that VISE is running Luau scripts and that the file is directly inside VODKA's scripts folder. If the game does not start, remove the script and check your VISE log.
+
+Unofficial fan project by PAPOMADEIT. Not affiliated with or endorsed by Rockstar Games, Take-Two Interactive, or VODKA.

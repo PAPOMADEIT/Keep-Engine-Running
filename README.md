@@ -1,53 +1,59 @@
 # Keep Engine Running
 
-<p align="center">
-  <img src="docs/images/keep-engine-running-night.png" alt="Keep Engine Running in VODKA" width="900">
-</p>
+**Version:** 1.0.0  
+**GTA VI single-player mod for VODKA**
 
-<p align="center"><strong>Leave the driver's seat without shutting off a running engine.</strong></p>
+This mod is designed to work on a **non-official PC port of GTA VI**. It may be unstable or not work correctly on other runners or game builds.
 
-A small, focused single-player mod for VODKA by **PAPOMADEIT**.
+This mod contains:
 
-> **Compatibility:** Tested only with VODKA. VISE is required. ViceHook is not required.
+- No files belonging to Rockstar Games
+- No port or files required for a port
+- No bypassing of anti-piracy protections
+
+## Prerequisite: VISE
+
+- VISE with Luau script support is required.
+- ViceHook is not required.
+- Tested only with VODKA.
+
+## Description
+
+Keep Engine Running leaves a vehicle's engine idling when you leave the driver's seat with one normal exit press. It makes the game's existing engine behavior the default, without adding a new menu or changing vehicle controls.
 
 ## What it does
 
-- Keeps a vehicle's engine idling when you exit the driver's seat normally.
+- Keeps a running engine on when you exit normally.
 - Works with Xbox **Y**, PlayStation **Triangle**, and the keyboard exit key.
-- Preserves the game's normal behavior when the engine was already off.
-- Does not override damage, fuel depletion, or scripted engine shutdowns.
+- Does not start an engine that was already off.
+- Does not override damage, fuel depletion, or scripted shutdowns.
 - Makes no changes to game files.
-
-## Requirements
-
-- VODKA
-- VISE with Luau script support
-- A single-player game build compatible with your VISE installation
-
-VISE, ViceHook, NativeQuit, and game files are not included. Obtain dependencies separately.
 
 ## Installation
 
-1. Close the game and VODKA.
-2. Copy `scripts/keep_engine_running.luau` into the VODKA `scripts` folder.
-3. Start VODKA and launch the game.
-4. Drive a vehicle, stop, and exit normally. The engine should continue idling.
+1. Install VISE and start VODKA once to confirm it works.
+2. Close the game and VODKA.
+3. Copy `scripts/keep_engine_running.luau` into the VODKA `scripts` folder.
+4. Start the game, drive a vehicle, stop, and exit normally.
+
+The engine should continue idling.
 
 ## Removal
 
 Close the game and delete `scripts/keep_engine_running.luau` from the VODKA folder, then restart the game.
 
-## Troubleshooting
+## Not working?
 
-- **The engine still shuts off:** Confirm VISE is running Luau scripts and that the file is directly inside VODKA's `scripts` folder.
-- **The game does not start:** Remove the script, launch once to confirm the base setup, then check your VISE log.
-- **The engine was already off:** This mod intentionally does not start stopped engines.
+- Confirm the file is directly inside VODKA's `scripts` folder.
+- Confirm VISE is running Luau scripts.
+- If the game does not start, remove the script and check your VISE log.
+- An engine that was already off is intentionally not started by this mod.
 
 ## Screenshots
 
-| Night scene | Front view |
-|---|---|
-| ![Night scene](docs/images/keep-engine-running-night.png) | ![Front view](docs/images/keep-engine-running-front.png) |
+![Keep Engine Running at night](docs/images/keep-engine-running-night.png)
+
+![Keep Engine Running front view](docs/images/keep-engine-running-front.png)
 
 ## License
 
