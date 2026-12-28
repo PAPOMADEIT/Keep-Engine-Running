@@ -1,0 +1,26 @@
+IMPORTANT: This mod was tested only with VODKA.
+
+Dependency check
+- VISE: Required.
+- ViceHook: Not required.
+
+Keep Engine Running
+
+What it does
+Keeps a vehicle engine running when you leave the driver's seat with one normal
+exit press (Xbox Y, PlayStation Triangle, or the keyboard vehicle-exit key).
+It does not start an engine that was already off and does not override damage,
+fuel, or scripted shutdowns.
+
+Installation
+1. Close the game and VODKA.
+2. Copy scripts\keep_engine_running.luau into the VODKA scripts folder.
+3. Start VODKA and the game. VISE Luau support is required.
+
+Deletion
+Close the game and delete scripts\keep_engine_running.luau from the VODKA folder, then
+restart the game.
+
+
+
+
