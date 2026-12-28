@@ -60,3 +60,4 @@ Close the game and delete `scripts/keep_engine_running.luau` from the VODKA fold
 MIT License. See [LICENSE.txt](LICENSE.txt).
 
 Unofficial fan project. Not affiliated with or endorsed by Rockstar Games, Take-Two Interactive, or VODKA.
+
